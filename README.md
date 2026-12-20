@@ -1,3 +1,7 @@
+[![make.fun · desk-spec-rego-20261218](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![rank](https://make.fun/badge/desk-spec-rego-20261218/pg1037/spec-rego-entry/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![reward](https://make.fun/badge/desk-spec-rego-20261218/pg1037/spec-rego-entry/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+
 # spec-rego: Rego in JavaScript, built to a design
 
 An open effort to write Rego, the policy language of the Open Policy Agent, again in plain JavaScript (ES modules for
